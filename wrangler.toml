@@ -1,0 +1,8 @@
+name = "k-auto-shop-api"
+main = "src/index.js"
+compatibility_date = "2026-12-19"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "k-auto-shop-db"
+database_id = "d66f047d-148c-4341-aeb2-8995932449cd"
